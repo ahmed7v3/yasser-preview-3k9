@@ -22,6 +22,16 @@
     items.forEach(function (el) { el.classList.add('in'); });
   }
 
+  /* safety net: if the observer never fires (blocked JS, odd browser, very slow
+     paint), reveal anything already on screen so the page can never stay blank */
+  setTimeout(function () {
+    var vh = window.innerHeight || 800;
+    document.querySelectorAll('.reveal:not(.in)').forEach(function (el) {
+      var r = el.getBoundingClientRect();
+      if (r.top < vh && r.bottom > 0) { el.classList.add('in'); }
+    });
+  }, 2200);
+
   /* ---- scroll-driven bits ---- */
   var header = document.getElementById('header');
   var bar = document.getElementById('progressBar');
