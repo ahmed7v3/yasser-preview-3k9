@@ -132,9 +132,9 @@ p{margin:0 0 1.1em}
 .hero-title .line{display:block;overflow:hidden;padding-block:.1em;margin-block:-.12em}
 .hero-title .line>span{display:block;transform:none;transition:transform 1.15s var(--ease)}
 html.js .hero-title .line>span{transform:translateY(140%)}
-body.loaded .hero-title .line:nth-child(1)>span{transition-delay:.12s}
-body.loaded .hero-title .line:nth-child(2)>span{transition-delay:.26s;color:var(--ink)}
-body.loaded .hero-title .line>span{transform:none}
+html.js body.loaded .hero-title .line:nth-child(1)>span{transition-delay:.12s}
+html.js body.loaded .hero-title .line:nth-child(2)>span{transition-delay:.26s;color:var(--ink)}
+html.js body.loaded .hero-title .line>span{transform:none}
 .hero-title .line:nth-child(2)>span{
   background:linear-gradient(100deg,var(--ink) 30%,var(--maroon) 62%,var(--gold) 96%);
   -webkit-background-clip:text;background-clip:text;color:transparent;
@@ -297,8 +297,8 @@ a.contact-card:hover{border-color:var(--gold);transform:translateY(-3px);backgro
 .reveal{opacity:1;transform:none;transition:opacity .95s var(--ease),transform .95s var(--ease);transition-delay:var(--d,0ms)}
 html.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .95s var(--ease),transform .95s var(--ease);transition-delay:var(--d,0ms)}
 html.js .reveal.in{opacity:1;transform:none}
-.timeline li.reveal{transform:translateY(18px)}
 html.js .timeline li.reveal.in{transform:none}
+.timeline li.reveal{transform:translateY(18px)}
 
 /* ---------- mobile nav ---------- */
 .mobile-nav{
